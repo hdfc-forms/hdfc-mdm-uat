@@ -1,0 +1,147 @@
+.maintenance-list-wrapper {
+    font-family: var(--body-font-family, sans-serif);
+    margin: 2rem 0;
+}
+
+/* ── Header bar ─────────────────────────────────────────────────────────── */
+.maintenance-list-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.maintenance-list-header h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    color: var(--text-color, #333);
+}
+
+.maintenance-refresh-btn {
+    background: none;
+    border: 1px solid #1a5276;
+    color: #1a5276;
+    padding: 0.35rem 0.75rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.875rem;
+    transition: background 0.15s, color 0.15s;
+}
+
+.maintenance-refresh-btn:hover {
+    background: #1a5276;
+    color: #fff;
+}
+
+/* ── Table ──────────────────────────────────────────────────────────────── */
+.maintenance-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.maintenance-table thead tr {
+    background: #1a5276;
+    color: #fff;
+}
+
+.maintenance-table th,
+.maintenance-table td {
+    padding: 0.6rem 0.8rem;
+    text-align: left;
+    border: 1px solid #dce3ea;
+}
+
+.maintenance-table tbody tr:nth-child(even) {
+    background: #f4f8fb;
+}
+
+.maintenance-table tbody tr:hover {
+    background: #eaf2f8;
+}
+
+/* ── Status badges ──────────────────────────────────────────────────────── */
+.status-badge {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: capitalize;
+    letter-spacing: 0.02em;
+}
+
+.status-upcoming {
+    background: #d6eaf8;
+    color: #1a5276;
+}
+
+.status-active {
+    background: #d5f5e3;
+    color: #1e8449;
+}
+
+.status-completed {
+    background: #eaecee;
+    color: #626567;
+}
+
+.status-unknown {
+    background: #fef9e7;
+    color: #9a7d0a;
+}
+
+/* ── States ─────────────────────────────────────────────────────────────── */
+.maintenance-list-loading,
+.maintenance-list-empty,
+.maintenance-list-error {
+    padding: 1.5rem;
+    text-align: center;
+    border: 1px dashed #ccc;
+    border-radius: 6px;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.maintenance-list-error {
+    color: #c0392b;
+    border-color: #f1948a;
+    background: #fdedec;
+}
+
+/* ── Responsive ─────────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+    .maintenance-table thead {
+        display: none;
+    }
+
+    .maintenance-table,
+    .maintenance-table tbody,
+    .maintenance-table tr,
+    .maintenance-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .maintenance-table td {
+        border: none;
+        border-bottom: 1px solid #eee;
+        padding: 0.4rem 0.8rem;
+    }
+
+    .maintenance-table td::before {
+        content: attr(data-label);
+        font-weight: 600;
+        display: block;
+        font-size: 0.75rem;
+        color: #888;
+        margin-bottom: 0.15rem;
+    }
+
+    .maintenance-table tr {
+        border: 1px solid #dce3ea;
+        margin-bottom: 0.75rem;
+        border-radius: 6px;
+        overflow: hidden;
+    }
+}
