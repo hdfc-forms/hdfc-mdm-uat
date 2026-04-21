@@ -169,6 +169,7 @@ export default class DocBasedFormToAF {
     'Min Error Message': 'constraintMessages.min',
     'Max Error Message': 'constraintMessages.max',
     'Custom Type': ':type',
+    Action: 'action',
   };
 
   /**
@@ -259,6 +260,11 @@ export default class DocBasedFormToAF {
             formDef.redirectUrl = submitValue;
           } else if (submitValue) {
             formDef.thankYouMsg = submitValue;
+          }
+          // Action column on submit row sets the form-level submission target
+          if (field.action) {
+            formDef.action = field.action;
+            delete field.action;
           }
         }
 
