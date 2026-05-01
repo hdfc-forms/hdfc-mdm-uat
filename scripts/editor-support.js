@@ -55,7 +55,9 @@ async function applyChanges(event) {
     if (block) {
       const blockResource = block.getAttribute('data-aue-resource');
       const newBlock = parsedUpdate.querySelector(`[data-aue-resource="${blockResource}"]`);
-      if (newBlock) {
+      if (block.dataset.aueModel === 'form') {
+        return true;
+      } else if (newBlock) {
         newBlock.style.display = 'none';
         block.insertAdjacentElement('afterend', newBlock);
         decorateButtons(newBlock);
@@ -98,7 +100,11 @@ async function applyChanges(event) {
   return false;
 }
 
+<<<<<<< HEAD
 function attachEventListeners(main) {
+=======
+async function attachEventListners(main) {
+>>>>>>> b9d7a93 (feat: Adding Form block along with embed)
   [
     'aue:content-patch',
     'aue:content-update',
@@ -112,6 +118,8 @@ function attachEventListeners(main) {
     const applied = await promiseChanges$;
     if (!applied) window.location.reload();
   }));
+  const module = await import('./form-editor-support.js');
+  module.attachEventListners(main);
 }
 
 attachEventListeners(document.querySelector('main'));
