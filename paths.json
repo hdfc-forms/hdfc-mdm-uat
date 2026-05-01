@@ -1,6 +1,7 @@
 {
   "mappings": [
 <<<<<<< HEAD
+<<<<<<< HEAD
     "/content/aem-boilerplate/:/"
   ],
   "includes": [
@@ -10,5 +11,14 @@
     "/content/showcase/configuration:/.helix/config.json",
     "/content/showcase/metadata:/metadata.json"
 >>>>>>> ca958c6 (Changing filter)
+=======
+    "/content/showcase/:/",
+    "/content/showcase/configuration:/.helix/config.json",
+    "/content/showcase/metadata:/metadata.json"
+  ],
+  "includes": [
+    "/content/",
+    "/content/dam/"
+>>>>>>> 82ad722 (mapping showcase as root)
   ]
 }
