@@ -1,8 +1,14 @@
 {
   "mappings": [
+<<<<<<< HEAD
     "/content/aem-boilerplate/:/"
   ],
   "includes": [
     "/content/aem-boilerplate/"
+=======
+    "/:/",
+    "/content/showcase/configuration:/.helix/config.json",
+    "/content/showcase/metadata:/metadata.json"
+>>>>>>> ca958c6 (Changing filter)
   ]
 }
