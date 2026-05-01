@@ -3,6 +3,7 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     "/content/aem-boilerplate/:/"
   ],
   "includes": [
@@ -19,10 +20,14 @@
 =======
     "/:/"
 >>>>>>> b9e715d (adding back path.json (#20))
+=======
+    "/:/"
+>>>>>>> b94d6ed (adding back path.json (#21))
   ],
   "includes": [
     "/content/",
     "/content/dam/"
+<<<<<<< HEAD
 <<<<<<< HEAD
 >>>>>>> 82ad722 (mapping showcase as root)
   ]
@@ -31,3 +36,7 @@
   ]
 }
 >>>>>>> b9e715d (adding back path.json (#20))
+=======
+  ]
+}
+>>>>>>> b94d6ed (adding back path.json (#21))
