@@ -2,6 +2,7 @@
   "mappings": [
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     "/content/aem-boilerplate/:/"
   ],
   "includes": [
@@ -15,10 +16,18 @@
     "/content/showcase/:/",
     "/content/showcase/configuration:/.helix/config.json",
     "/content/showcase/metadata:/metadata.json"
+=======
+    "/:/"
+>>>>>>> b9e715d (adding back path.json (#20))
   ],
   "includes": [
     "/content/",
     "/content/dam/"
+<<<<<<< HEAD
 >>>>>>> 82ad722 (mapping showcase as root)
   ]
 }
+=======
+  ]
+}
+>>>>>>> b9e715d (adding back path.json (#20))
