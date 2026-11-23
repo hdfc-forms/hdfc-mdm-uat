@@ -1,3 +1,13 @@
+function escapeHTML(str) {
+  if (str === null || str === undefined) return '';
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 function getStatus(start, end) {
   const now = Date.now();
   const s = new Date(start).getTime();
@@ -44,11 +54,11 @@ function buildTable(records) {
     const status = getStatus(rec['Maintenance Start'], rec['Maintenance End']);
     const tr = document.createElement('tr');
     tr.innerHTML = `
-      <td>${rec['Journey Name'] || '—'}</td>
-      <td>${formatDateTime(rec['Maintenance Start'])}</td>
-      <td>${formatDateTime(rec['Maintenance End'])}</td>
-      <td>${rec.Reason || rec['maintenance-reason'] || '—'}</td>
-      <td><span class="status-badge status-${status}">${status}</span></td>`;
+      <td>${escapeHTML(rec['Journey Name'] || '—')}</td>
+      <td>${escapeHTML(formatDateTime(rec['Maintenance Start']))}</td>
+      <td>${escapeHTML(formatDateTime(rec['Maintenance End']))}</td>
+      <td>${escapeHTML(rec.Reason || rec['maintenance-reason'] || '—')}</td>
+      <td><span class="status-badge status-${escapeHTML(status)}">${escapeHTML(status)}</span></td>`;
     tbody.appendChild(tr);
   });
   table.appendChild(tbody);
